@@ -426,144 +426,144 @@ const cultivatedPlants = [
 
 {
     name:"Тюльпан",
-    images:["images/IMG_0388.jpg"]
+    images:["images/IMG_0388.JPG"]
 },
 
 {
     name:"Ревень лекарственный",
-    images:["images/IMG_0453.jpg"]
+    images:["images/IMG_0453.JPG"]
 },
 
 {
     name:"Каприфоль",
-    images:["images/IMG_0498.jpg"]
+    images:["images/IMG_0498.JPG"]
 },
 
 {
     name:"Петуния",
-    images:["images/IMG_0822.jpg"]
+    images:["images/IMG_0822.JPG"]
 },
 
 {
     name:"Очиток ложный",
-    images:["images/IMG_0944.jpg"]
+    images:["images/IMG_0944.JPG"]
 },
 
 {
     name:"Живокость высокая",
     images:[
-        "images/IMG_0950.jpg",
-        "images/IMG_0945.jpg"
+        "images/IMG_0950.JPG",
+        "images/IMG_0945.JPG"
     ]
 },
 
 {
     name:"Вишня обыкновенная",
     images:[
-        "images/IMG_1174.jpg",
-        "images/IMG_1178.jpg"
+        "images/IMG_1174.JPG",
+        "images/IMG_1178.JPG"
     ]
 },
 
 {
     name:"Смородина красная",
-    images:["images/IMG_1175.jpg"]
+    images:["images/IMG_1175.JPG"]
 },
 
 {
     name:"Львиный зев",
     images:[
-        "images/IMG_1664.jpg",
-        "images/IMG_5505.jpg",
-        "images/IMG_5514.jpg"
+        "images/IMG_1664.JPG",
+        "images/IMG_5505.JPG",
+        "images/IMG_5514.JPG"
     ]
 },
 
 {
     name:"Озимая пшеница",
     images:[
-        "images/IMG_1683.jpg",
-        "images/IMG_1682.jpg"
+        "images/IMG_1683.JPG",
+        "images/IMG_1682.JPG"
     ]
 },
 
 {
     name:"Картофель",
     images:[
-        "images/IMG_1688.jpg",
-        "images/IMG_1687.jpg",
-        "images/IMG_1685.jpg"
+        "images/IMG_1688.JPG",
+        "images/IMG_1687.JPG",
+        "images/IMG_1685.JPG"
     ]
 },
 
 {
     name:"Фиалка трёхцветная",
-    images:["images/IMG_1693.jpg"]
+    images:["images/IMG_1693.JPG"]
 },
 
 {
     name:"Синяк обыкновенный",
-    images:["images/IMG_1714.jpg"]
+    images:["images/IMG_1714.JPG"]
 },
 
 {
     name:"Редька масляничная",
-    images:["images/IMG_1734.jpg"]
+    images:["images/IMG_1734.JPG"]
 },
 
 {
     name:"Спирея японская",
-    images:["images/IMG_1960.jpg"]
+    images:["images/IMG_1960.JPG"]
 },
 
 {
     name:"Лилейник буро-жёлтый",
-    images:["images/IMG_1996.jpg"]
+    images:["images/IMG_1996.JPG"]
 },
 
 {
     name:"Бегония вечноцветущая",
-    images:["images/IMG_2071.jpg"]
+    images:["images/IMG_2071.JPG"]
 },
 
 {
     name:"Бархатцы прямостоячие",
-    images:["images/IMG_2261.jpg"]
+    images:["images/IMG_2261.JPG"]
 },
 
 {
     name:"Лён обыкновенный",
-    images:["images/IMG_2263.jpg"]
+    images:["images/IMG_2263.JPG"]
 },
 
 {
     name:"Роза 'Бенжамин Бриттен'",
     images:[
-        "images/IMG_2272.jpg",
-        "images/IMG_2265.jpg"
+        "images/IMG_2272.JPG",
+        "images/IMG_2265.JPG"
     ]
 },
 
 {
     name:"Роза чайно-гибридная",
-    images:["images/IMG_2275.jpg"]
+    images:["images/IMG_2275.JPG"]
 },
 
 {
     name:"Георгин",
     images:[
-        "images/IMG_2287.jpg",
-        "images/IMG_2277.jpg",
-        "images/IMG_2295.jpg"
+        "images/IMG_2287.JPG",
+        "images/IMG_2277.JPG",
+        "images/IMG_2295.JPG"
     ]
 },
 
 {
     name:"Бархатцы отклонённые",
     images:[
-        "images/IMG_2280.jpg",
-        "images/IMG_2278.jpg",
-        "images/IMG_5478.jpg"
+        "images/IMG_2280.JPG",
+        "images/IMG_2278.JPG",
+        "images/IMG_5478.JPG"
     ]
 },
 
@@ -585,43 +585,43 @@ const cultivatedPlants = [
 {
     name:"Флокс Друммонда",
     images:[
-        "images/IMG_2321.jpg",
-        "images/IMG_2322.jpg"
+        "images/IMG_2321.JPG",
+        "images/IMG_2322.JPG"
     ]
 },
 
 {
     name:"Стахис шерстистый",
-    images:["images/IMG_2323.jpg"]
+    images:["images/IMG_2323.JPG"]
 },
 
 {
     name:"Груша обыкновенная",
     images:[
-        "images/IMG_5049.jpg",
-        "images/IMG_2347.jpg",
-        "images/IMG_5141.jpg"
+        "images/IMG_5049.JPG",
+        "images/IMG_2347.JPG",
+        "images/IMG_5141.JPG"
     ]
 },
 
 {
     name:"Гадючий лук",
-    images:["images/IMG_3120.jpg"]
+    images:["images/IMG_3120.JPG"]
 },
 
 {
     name:"Айва обыкновенная",
-    images:["images/IMG_4806.jpg"]
+    images:["images/IMG_4806.JPG"]
 },
 
 {
     name:"Мордовник шароголовый",
-    images:["images/IMG_4979.jpg"]
+    images:["images/IMG_4979.JPG"]
 },
 
 {
     name:"Георгин 'Эдинбург'",
-    images:["images/IMG_5139.jpg"]
+    images:["images/IMG_5139.JPG"]
 },
 
 {
@@ -632,39 +632,39 @@ const cultivatedPlants = [
 {
     name:"Хатьма тюрингенская",
     images:[
-        "images/IMG_5472.jpg",
-        "images/IMG_5473.jpg"
+        "images/IMG_5472.JPG",
+        "images/IMG_5473.JPG"
     ]
 },
 
 {
     name:"Бархатцы тонколистные",
     images:[
-        "images/IMG_5493.jpg",
-        "images/IMG_5486.jpg",
-        "images/IMG_5497.jpg"
+        "images/IMG_5493.JPG",
+        "images/IMG_5486.JPG",
+        "images/IMG_5497.JPG"
 
     ]
 },
 
 {
     name:"Кориандр посевной",
-    images:["images/IMG_5489.jpg"]
+    images:["images/IMG_5489.JPG"]
 },
 
 {
     name:"Календула лекарственная",
-    images:["images/IMG_5495.jpg"]
+    images:["images/IMG_5495.JPG"]
 },
 
 {
     name:"Хризантема",
-    images:["images/IMG_5500.jpg"]
+    images:["images/IMG_5500.JPG"]
 },
 
 {
     name:"Цинния",
-    images:["images/IMG_5506.jpg"]
+    images:["images/IMG_5506.JPG"]
 },
 
 ];
