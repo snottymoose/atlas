@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Фотоатлас флоры Новгородской области</title>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<div class="modal" id="modal">
+
+    <span class="close-btn" id="closeModal">&times;</span>
+
+    <button class="nav-btn prev" id="prevBtn">&#10094;</button>
+
+    <img id="modalImage">
+
+    <button class="nav-btn next" id="nextBtn">&#10095;</button>
+
+    <div class="modal-title" id="modalTitle"></div>
+
+</div>
+
+<body>
+
+<header class="hero">
+
+<img class="hero-image sharp" src="images/IMG_5400.JPG" alt="">
+<img class="hero-image blurred" src="images/IMG_5400b.JPG" alt="">
+
+<div class="hero-content">
+
+<h1>Фотоатлас флоры<br>Новгородской области</h1>
+
+<p>
+Авторская коллекция фотографий растений,
+собранная в ходе полевых наблюдений
+</p>
+
+<div class="stats">
+
+<div>
+<div class="stat-number">106</div>
+<div class="stat-label">видов</div>
+</div>
+
+<div>
+<div class="stat-number">157</div>
+<div class="stat-label">фотографий</div>
+</div>
+
+<div>
+<div class="stat-number">2023–2024</div>
+<div class="stat-label">годы съёмки</div>
+</div>
+
+</div>
+
+</div>
+
+</header>
+
+<main>
+
+<input
+id="search"
+class="search"
+placeholder="Поиск..."
+>
+
+<div class="filters">
+    <button id="wildBtn" class="filter active">Дикорастущие</button>
+    <button id="cultBtn" class="filter active">Культурные</button>
+</div>
+
+<div id="counter" class="counter"></div>
+
+<div id="gallery" class="gallery"></div>
+
+</main>
+
+<script src="data/plants.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
