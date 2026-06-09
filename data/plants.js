@@ -569,17 +569,17 @@ const cultivatedPlants = [
 
 {
     name:"Алиссум морской",
-    images:["images/IMG_2291.jpg"]
+    images:["images/IMG_2291.JPG"]
 },
 
 {
     name:"Газания жестковатая",
-    images:["images/IMG_2311.jpg"]
+    images:["images/IMG_2311.JPG"]
 },
 
 {
     name:"Роза 'Абрахам Дарби'",
-    images:["images/IMG_2315.jpg"]
+    images:["images/IMG_2315.JPG"]
 },
 
 {
@@ -626,7 +626,7 @@ const cultivatedPlants = [
 
 {
     name:"Амарант хвостатый",
-    images:["images/IMG_5142.jpg"]
+    images:["images/IMG_5142.JPG"]
 },
 
 {
